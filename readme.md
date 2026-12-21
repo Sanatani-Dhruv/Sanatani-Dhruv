@@ -55,3 +55,7 @@ who is trying to specialise in Full Stack Web Development....
 ---
 
 - [cliPort - Developer Portfolio of Dhruv Solanki](https://dhruv-dev.pages.dev)
+- [View Projects](https://dhruv-dev.pages.dev/projects)
+- [View Skills](https://dhruv-dev.pages.dev/skills)
+- [View About](https://dhruv-dev.pages.dev/about)
+- [View Contact](https://dhruv-dev.pages.dev/contact)
